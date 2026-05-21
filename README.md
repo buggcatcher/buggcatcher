@@ -7,13 +7,12 @@
   <tr>
     <td width="60%" style="vertical-align: top;">
       <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=buggcatcher&theme=github_dark" alt="Top languages by repo badge"/>      
-      <br>
+      <br><br><br>
       <h3>My Research Interest:</h3>
       <ul style="font-size: 14px; list-style-type: none;">
         <li>    Encryption & Cryptography</li>
-        <li>    Software Analysis</li>
+        <li>    System Analysis</li>
         <li>    OS/Embedded Security</li>
-        <li>    Blockchain Technology</li>
       </ul>
       <h3>Open to:</h3>
       <ul style="font-size: 14px; list-style-type: none;">
