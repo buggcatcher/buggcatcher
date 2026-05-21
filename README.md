@@ -3,6 +3,11 @@
     <td colspan="2" align="center" width="100%" height="64">
       <p>System-level C Developer at <a href="https://www.42network.org/42-schools/">42</a>, Florence.  Click <a href="https://github.com/buggcatcher?tab=repositories">here</a> for my repos.</p>
     </td>
+    
+  <td colspan="2" align="center" width="100%" height="64">
+  <img src="https://github.com/buggcatcher/buggcatcher/main/solarpunk-banner.svg" width="100%"/>
+  </td>
+  
   </tr>
   <tr>
     <td width="60%" style="vertical-align: top;">
