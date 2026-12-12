@@ -32,7 +32,7 @@
       &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
     </td>
     <td width="40%" style="position: relative;">
-      <h3>Languages:</h3>
+      <p><sub>Languages:</sub><br>
       <img src="https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white" alt="C" />
       <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white" alt="C++" />
       <img src="https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white" alt="Go" />
@@ -41,8 +41,8 @@
       <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white" alt="Bash" />
       <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5" />
       <img src="https://img.shields.io/badge/CSS-663399?style=flat&logo=css&logoColor=white" alt="CSS" />
-      <br>
-      <h3>Frontend:</h3>
+      </p>
+      <p><sub>Frontend:</sub><br>
       <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React" />
       <img src="https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white" alt="Angular" />
       <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white" alt="Vue.js" />
@@ -50,41 +50,40 @@
       <img src="https://img.shields.io/badge/React_Three_Fiber-000000?style=flat&logo=threedotjs&logoColor=white" alt="React Three Fiber" />
       <img src="https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white" alt="Vite" />
       <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-      <br>
-      <h3>Backend:</h3>
+      </p>
+      <p><sub>Backend:</sub><br>
       <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js" />
       <img src="https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white" alt="Django" />
       <img src="https://img.shields.io/badge/WebSocket-333333?style=flat" alt="WebSocket" />
       <img src="https://img.shields.io/badge/NGINX-009639?style=flat&logo=nginx&logoColor=white" alt="NGINX" />
-      <br>
-      <h3>Database:</h3>
+      </p>
+      <p><sub>Database:</sub><br>
       <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL" />
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-      <br>
-      <h3>DevOps &amp; Systems:</h3>
+      </p>
+      <p><sub>DevOps &amp; Systems:</sub><br>
       <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux" />
       <img src="https://img.shields.io/badge/Fedora-51A2DA?style=flat&logo=fedora&logoColor=white" alt="Fedora" />
       <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" />
       <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker Compose" />
       <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" />
-      <br>
-      <h3>Debugging &amp; Security:</h3>
+      </p>
+      <p><sub>Debugging &amp; Security:</sub><br>
       <img src="https://img.shields.io/badge/GDB-A42E2B?style=flat&logo=gnu&logoColor=white" alt="GDB" />
       <img src="https://img.shields.io/badge/Valgrind-4B4B4B?style=flat" alt="Valgrind" />
       <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white" alt="Wireshark" />
       <img src="https://img.shields.io/badge/sqlmap-2E3440?style=flat" alt="sqlmap" />
       <img src="https://img.shields.io/badge/CyberChef-1F6FEB?style=flat" alt="CyberChef" />
-      <br>
-      <h3>IDEs:</h3>
+      </p>
+      <p><sub>IDEs:</sub><br>
       <img src="https://img.shields.io/badge/VS_Code-0078D7?style=flat" alt="VS Code" />
       <img src="https://img.shields.io/badge/Vim-019733?style=flat&logo=vim&logoColor=white" alt="Vim" />
-      <br>
-      <h3>Connect with me:</h3>
-      <div style="position: relative;">
+      </p>
+      <p><sub>Connect with me:</sub><br>
         <a href="https://www.linkedin.com/in/marko-ilincic-891653350/">
           <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat" alt="LinkedIn" />
         </a>
-      </div>
+      </p>
       <br>
       <br>
       <br>
