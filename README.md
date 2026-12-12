@@ -78,6 +78,9 @@
         <a href="https://www.linkedin.com/in/marko-ilincic-891653350/">
           <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat" alt="LinkedIn" />
         </a>
+        <a href="mailto:marko.ilincic.dev@gmail.com">
+          <img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" />
+        </a>
       </p>
     </td>
   </tr>
