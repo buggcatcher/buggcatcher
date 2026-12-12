@@ -8,9 +8,8 @@
     </td>
   </tr>
   <tr>
-    <td width="60%" style="vertical-align: top;">
-      <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=buggcatcher&theme=github_dark" alt="Top languages by repo badge"/>      
-      <br><br><br>
+    <td width="60%" valign="top">
+      <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=buggcatcher&theme=github_dark" alt="Top languages by repo badge"/>
       <h3>My Research Interest:</h3>
       <ul style="font-size: 14px; list-style-type: none;">
         <li>    Encryption & Cryptography</li>
@@ -18,24 +17,14 @@
         <li>    OS/Embedded Security</li>
       </ul>
       <h3>Open to:</h3>
+      <img align="right" src="https://raw.githubusercontent.com/buggcatcher/public/main/bugcatcher-weedle.gif" alt="Bug Catcher and Weedle" />
       <ul style="font-size: 14px; list-style-type: none;">
         <li>    Sys Dev Research/Job/Internship</li>
         <li>    Low-level security projects</li>
         <li>    Bug Bunties</li>
       </ul>
-      <br>
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-      <p align="right">
-        <img src="https://github.com/buggcatcher/public/blob/main/weedle.gif?raw=true" alt="Weedle" />
-        <img src="https://github.com/buggcatcher/public/blob/main/bugcatcher.png?raw=true" alt="Bug Catcher" />&nbsp;&nbsp;&nbsp;&nbsp;
-      </p>
     </td>
-    <td width="40%" style="position: relative;">
+    <td width="40%" valign="top">
       <p><sub>Languages:</sub><br>
       <img src="https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white" alt="C" />
       <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white" alt="C++" />
