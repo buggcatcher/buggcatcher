@@ -3,13 +3,11 @@
     <td colspan="2" align="center" width="100%">
       <div align="left">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://github-view-counter.vercel.app/api?username=buggcatcher&style=nobg&icon=false&label=views:&size=12&color=39d353">
-          <img src="https://github-view-counter.vercel.app/api?username=buggcatcher&style=nobg&icon=false&label=views:&size=12&color=1a7f37" align="right" alt="Profile views" />
-        </picture>
-        <picture>
           <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/buggcatcher/public/main/header-dark.svg">
           <img align="left" src="https://raw.githubusercontent.com/buggcatcher/public/main/header-light.svg" alt="BuggCatcher - Low level C C++ Developer at 42 Florence">
         </picture>
+        <br><br><br><br><br>
+        <img align="right" src="https://komarev.com/ghpvc/?username=buggcatcher&label=views&color=39d353&style=flat" alt="Profile views" />
       </div>
     </td>
   </tr>
