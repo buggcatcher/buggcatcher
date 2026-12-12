@@ -9,7 +9,8 @@
   </tr>
   <tr>
     <td width="60%" valign="top">
-      <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=buggcatcher&theme=github_dark" alt="Top languages by repo badge"/>
+      <br>
+      <img hspace="15" src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=buggcatcher&theme=github_dark" alt="Top languages by repo badge"/>
       <h3>My Research Interest:</h3>
       <ul style="font-size: 14px; list-style-type: none;">
         <li>    Encryption & Cryptography</li>
@@ -17,15 +18,14 @@
         <li>    OS/Embedded Security</li>
       </ul>
       <h3>Open to:</h3>
-      <img align="right" src="https://raw.githubusercontent.com/buggcatcher/public/main/bugcatcher-weedle.gif" alt="Bug Catcher and Weedle" />
       <ul style="font-size: 14px; list-style-type: none;">
         <li>    Sys Dev Research/Job/Internship</li>
         <li>    Low-level security projects</li>
-        <li>    Bug Bunties</li>
+        <li>    Bug Bunties<img align="right" src="https://raw.githubusercontent.com/buggcatcher/public/main/bugcatcher-weedle.gif" alt="Bug Catcher and Weedle" /></li>
       </ul>
     </td>
     <td width="40%" valign="top">
-      <p><sub>Languages:</sub><br>
+      <p><small>Languages:</small><br>
       <img src="https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white" alt="C" />
       <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white" alt="C++" />
       <img src="https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white" alt="Go" />
@@ -35,7 +35,7 @@
       <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5" />
       <img src="https://img.shields.io/badge/CSS-663399?style=flat&logo=css&logoColor=white" alt="CSS" />
       </p>
-      <p><sub>Frontend:</sub><br>
+      <p><small>Frontend:</small><br>
       <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React" />
       <img src="https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white" alt="Angular" />
       <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white" alt="Vue.js" />
@@ -44,35 +44,35 @@
       <img src="https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white" alt="Vite" />
       <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
       </p>
-      <p><sub>Backend:</sub><br>
+      <p><small>Backend:</small><br>
       <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js" />
       <img src="https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white" alt="Django" />
       <img src="https://img.shields.io/badge/WebSocket-333333?style=flat" alt="WebSocket" />
       <img src="https://img.shields.io/badge/NGINX-009639?style=flat&logo=nginx&logoColor=white" alt="NGINX" />
       </p>
-      <p><sub>Database:</sub><br>
+      <p><small>Database:</small><br>
       <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL" />
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" />
       </p>
-      <p><sub>DevOps &amp; Systems:</sub><br>
+      <p><small>DevOps &amp; Systems:</small><br>
       <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux" />
       <img src="https://img.shields.io/badge/Fedora-51A2DA?style=flat&logo=fedora&logoColor=white" alt="Fedora" />
       <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" />
       <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker Compose" />
       <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" />
       </p>
-      <p><sub>Debugging &amp; Security:</sub><br>
+      <p><small>Debugging &amp; Security:</small><br>
       <img src="https://img.shields.io/badge/GDB-A42E2B?style=flat&logo=gnu&logoColor=white" alt="GDB" />
       <img src="https://img.shields.io/badge/Valgrind-4B4B4B?style=flat" alt="Valgrind" />
       <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white" alt="Wireshark" />
       <img src="https://img.shields.io/badge/sqlmap-2E3440?style=flat" alt="sqlmap" />
       <img src="https://img.shields.io/badge/CyberChef-1F6FEB?style=flat" alt="CyberChef" />
       </p>
-      <p><sub>IDEs:</sub><br>
+      <p><small>IDEs:</small><br>
       <img src="https://img.shields.io/badge/VS_Code-0078D7?style=flat" alt="VS Code" />
       <img src="https://img.shields.io/badge/Vim-019733?style=flat&logo=vim&logoColor=white" alt="Vim" />
       </p>
-      <p><sub>Connect with me:</sub><br>
+      <p><small>Connect with me:</small><br>
         <a href="https://www.linkedin.com/in/marko-ilincic-891653350/">
           <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat" alt="LinkedIn" />
         </a>
