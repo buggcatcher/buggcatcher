@@ -42,7 +42,7 @@
       <img src="https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white" alt="Angular" />
       <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white" alt="Vue.js" />
       <img src="https://img.shields.io/badge/Three.js-000000?style=flat&logo=threedotjs&logoColor=white" alt="Three.js" />
-      <img src="https://img.shields.io/badge/React_Three_Fiber-000000?style=flat&logo=threedotjs&logoColor=white" alt="React Three Fiber" />
+      <img src="https://img.shields.io/badge/Alpine.js-8BC0D0?style=flat&logo=alpinedotjs&logoColor=black" alt="Alpine.js" />
       <img src="https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white" alt="Vite" />
       <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
       </p>
@@ -65,10 +65,10 @@
       </p>
       <p><small>Debugging &amp; Security:</small><br>
       <img src="https://img.shields.io/badge/GDB-A42E2B?style=flat&logo=gnu&logoColor=white" alt="GDB" />
-      <img src="https://img.shields.io/badge/Valgrind-4B4B4B?style=flat" alt="Valgrind" />
+      <img src="https://img.shields.io/badge/Valgrind-4B4B4B?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNNSAxOS41aDE0VjIySDV6TTcgMTguOCA4LjIgMTQgNiAxMlY5LjJsNC4yLTUuMUwxMSAybDEuMyAyLjIgMyAuOSAzLjIgNS0xLjEgMi4xLTMuMS0xLjgtMiAuOSAzLjEgNC40IDEuNiAzLjF6TTEyLjYgNi40YTEgMSAwIDEgMCAuMDIgMHoiLz48L3N2Zz4%3D" alt="Valgrind" />
       <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white" alt="Wireshark" />
-      <img src="https://img.shields.io/badge/sqlmap-2E3440?style=flat" alt="sqlmap" />
-      <img src="https://img.shields.io/badge/CyberChef-1F6FEB?style=flat" alt="CyberChef" />
+      <img src="https://img.shields.io/badge/sqlmap-2E3440?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGcgZmlsbD0iI2ZmZiIgZmlsbC1ydWxlPSJldmVub2RkIiB0cmFuc2Zvcm09InJvdGF0ZSg0NSAxMiAxMikiPjxwYXRoIGQ9Ik05LjUgMWg1djEuOGgtNXpNMTEuMyAyLjhoMS40djIuNmgtMS40ek04LjYgNS40aDYuOHYxLjVIOC42ek05LjQgNi45aDUuMnY4LjZIOS40ek0xMC42IDloMS42di45aC0xLjZ6TTEwLjYgMTFoMS42di45aC0xLjZ6TTEwLjYgMTNoMS42di45aC0xLjZ6TTExLjIgMTUuNWgxLjZ2MS40aC0xLjZ6TTExLjY1IDE2LjloLjdWMjNoLS43eiIvPjwvZz48L3N2Zz4%3D" alt="sqlmap" />
+      <img src="https://img.shields.io/badge/CyberChef-1F6FEB?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNNi41IDE0LjVBNC4yIDQuMiAwIDAgMSA3LjMgNi4yIDQuOSA0LjkgMCAwIDEgMTYuNyA2LjIgNC4yIDQuMiAwIDAgMSAxNy41IDE0LjVWMTZoLTExek02LjUgMTcuMmgxMVYyMWgtMTF6TTkgMTRoMS4ydi0zLjJIOXpNMTEuNCAxNGgxLjJWMTBoLTEuMnpNMTMuOCAxNEgxNXYtMy4yaC0xLjJ6Ii8%2BPC9zdmc%2B" alt="CyberChef" />
       </p>
       <p><small>IDEs:</small><br>
       <img src="https://img.shields.io/badge/VS_Code-0078D7?style=flat" alt="VS Code" />
