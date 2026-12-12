@@ -4,10 +4,8 @@
       <div align="left">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/buggcatcher/public/main/header-dark.svg">
-          <img align="left" src="https://raw.githubusercontent.com/buggcatcher/public/main/header-light.svg" alt="BuggCatcher - Low level C C++ Developer at 42 Florence">
-        </picture>
-        <br><br><br><br><br>
-        <img align="right" src="https://komarev.com/ghpvc/?username=buggcatcher&label=views&color=196c2e&style=flat" alt="Profile views" />
+          <img width="90%" src="https://raw.githubusercontent.com/buggcatcher/public/main/header-light.svg" alt="BuggCatcher - Low level C C++ Developer at 42 Florence">
+        </picture><img src="https://komarev.com/ghpvc/?username=buggcatcher&label=views&color=196c2e&style=flat" alt="Profile views" />
       </div>
     </td>
   </tr>
